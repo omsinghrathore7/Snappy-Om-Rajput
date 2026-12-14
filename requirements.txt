@@ -21,4 +21,6 @@ pillow
 
 
 librosa
+torch==2.11.0
+torchaudio==2.11.0
 speechbrain
